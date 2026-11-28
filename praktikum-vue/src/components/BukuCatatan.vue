@@ -64,6 +64,7 @@ const jumlahSelesai = computed(() => {
           <option value="Pendidikan">Pendidikan</option>
           <option value="Teknologi">Teknologi</option>
           <option value="Sejarah">Sejarah</option>
+          <option value="Motivasi">Motivasi</option>
           <option value="Lainnya">Lainnya</option>
         </select>
 
