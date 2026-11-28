@@ -52,4 +52,46 @@ select {
   border-radius: 7px;
 }
 
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+}
 
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.buku-item {
+  padding: 15px;
+  margin-top: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.buku-item h3 {
+  margin: 0 0 8px;
+}
+
+.selesai {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.belum {
+  color: #d97706;
+  font-weight: bold;
+}
