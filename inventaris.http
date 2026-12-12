@@ -1,0 +1,21 @@
+
+### 1. GET Semua Data Inventaris
+GET http://localhost:5173/api/inventaris
+
+### 2. GET Detail Barang ID 2
+GET http://localhost:5173/api/inventaris/
+
+### 3. GET Barang yang Tidak Ditemukan
+GET http://localhost:5173/api/inventaris/99
+
+### 4. POST Menambahkan Barang Baru
+POST http://localhost:5173/api/inventaris
+Content-Type: application/json
+
+{
+  "nama": "Keyboard",
+  "kategori": "Perangkat Komputer",
+  "jumlah": 5,
+  "kondisi": "Layak Pakai",
+  "lokasi": "Lab Komputer"
+}
