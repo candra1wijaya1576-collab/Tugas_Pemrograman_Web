@@ -6,7 +6,7 @@ const app = new Hono()
 type Barang = {
   id: number
   nama: string
-  ketegori: string
+  kategori: string
   jumlah: number
   kondisi: string
   lokasi: string
@@ -31,7 +31,7 @@ let inventaris: Barang[] = [
     jumlah: 4,
     kondisi: 'Layak Pakai',
     lokasi: 'Lab Komputer'
-  }
+  },
   {
     id: 3,
     nama: 'Switch',
@@ -39,7 +39,7 @@ let inventaris: Barang[] = [
     jumlah: 4,
     kondisi: 'Sedikit Kurang Baik',
     lokasi: 'Ruang Server'
-  }
+  },
   {
     id: 4,
     nama: 'Router',
